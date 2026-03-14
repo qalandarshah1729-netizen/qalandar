@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PortFolio-Without-CSS</title>
+</head>
+
+<body style="background-color: black; color: white;">
+    
+    <header style="text-align: center; font-size: large;">
+        <b >Qalandar Shah-42687 </b>
+    </header>
+
+    <hr>
+    
+    <nav>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#Experience">Experience</a></li>
+        <li><a href="#Background">Academic Background</a></li>
+        <li><a href="#CI">Contact Information</a></li>
+        <li><a href="#reference">References</a></li>  
+        <li><a href="https://www.linkedin.com/feed/" target="_blank">Linkedin</a></li>  
+        <li><a href="https://github.com/Qalandar Shah-2002 " target="_blank">Github</a></li> 
+        <li><a href="https://42687-Qalandar.github.io/Page-2/" target="_blank">Page-2</a></li> 
+        <li><a href="https:// 42687-Qalandar.github.io/Page-3/" target="_blank">Page-3</a></li> 
+        <li><a href="https:// 42687-Qalandar.github.io/Page-4/" target="_blank">Page-4</a></li>  
+     </ul>
+     </nav>
+
+     <hr>
+
+    <h1 style="text-align: center;">Qalandar Shah </h1>
+    <h3 style="text-align: center;"><i>Computer Science - Student</i></h3>
+    
+    <hr>
+    
+    <section>
+    <h1 id="about">Personal Summary</h1>
+    <p>Curious and driven Computer Science student with a strong foundation in programming, data analysis, andcybersecurity. Seeking an internship/entry-level position to apply my skills in coding, data-driven problem-solving, and safeguarding digital assets. I am eager to learn from experienced professionals, contribute toinnovative projects, and grow at the intersection of technology, data, and security.</p>
+    </section>
+
+    <hr>
+
+    <h1 id="skills">Skills</h1>
+    <ul>
+        <li>SOC</li>
+        <li>Blue Teaming</li>
+        <li>Penetration Testing</li>
+        <li>Vulnerability Scanning</li>
+        <li>Data Scientist</li>
+        <li>Data Analyst</li>
+        <li>Database Administrator</li>
+        <li>Programming Languages - Python, Java , C , C++</li>
+        <li>Database Language - MySQL</li>
+    </ul>
+
+    <hr>
+
+    <h1 id="Experience">Experience</h1>
+    <h2>Security Operation Centre Intern</h2>
+    <h3><i>Rewterz | FEB 8 TO APR 5</i></h3>
+    <h3>Key Responsibilities</h3>
+
+    <ul>
+        <li>
+            <p>
+                Monitored network traffic and security alerts using SIEMtools to identify and analyze potential threats.
+        </p>
+    </li>
+        <li>
+            <p>
+                Assisted in investigating security incidents, includingphishing attempts, malware infections, and unauthorizedaccess.
+        </p>
+    </li>
+        <li>
+            <p>
+                Collaborated with the SOC team to respond to incidents byfollowing established incident response protocols.
+        </p>
+    </li>
+        <li>
+            <p>
+                Supported vulnerability assessments and helped in patchmanagement to enhance system security.
+        </p>
+    </li>
+        <li>
+            <p>
+                Documented incident findings, analysis, and remediationsteps for reporting and future reference.
+        </p>
+    </li>
+        <li>
+            <p>
+                Participated in daily threat intelligence briefings to stayupdated on emerging threats and attack vectors.
+        </p>
+    </li>
+    </ul>
+
+    <hr>
+
+    <h1 id="Background">Academic Background</h1>
+    <h2>Iqra University - H9 Islamabad</h2>
+    <h3><i>BS Computer Science | 2023 - PRESENT</i></h3>
+    <ul>
+        <li>Specialised in software engineering and security</li>
+    </ul>
+
+    <h2>Intermediate</h2>
+    <h3><i>Pre-Engineering | 2020 TO 2022</i></h3>
+    <ul>
+        <li>Cadet College Rawalpindi  li>
+    </ul>
+
+    <hr>
+    
+    <h1 id="CI">Contact Information</h1>
+    <p>
+        Street 2 , Khattak street<br>
+        Rawalpindi <br>
+        Phone: +92 3183517591 <br>
+        Email: 42687@iqraisb.edu.pk
+    </p>
+
+    <hr>
+
+    <h1 id="reference">Personal Reference</h1>
+    <p>
+        Asghar <br> Head Cyber Security Operations <br> Contact: Can be furniture upon request <br> <br> Swaleheen <br> Chief Information Security officer <br> Contact: Can be furniture upon request
+    </p>
+
+    <hr>
+
+    <p style="text-align: center;">&copy; This page is built by <b>Qalandar Shah </b> and the year was <b>2025</b> </p>
+
+</body>
+</html>
